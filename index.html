@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Estética Veicular Detalhamento Automotivo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="font-family: Arial; padding: 20px; background: #111; color: #fff;">
+
+<h2>Estética Veicular Detalhamento Automotivo</h2>
+
+<input placeholder="Cliente" id="cliente"><br><br>
+<input placeholder="Serviço" id="servico"><br><br>
+<input placeholder="Valor" id="valor" type="number"><br><br>
+
+<button onclick="gerar()">Gerar Orçamento</button>
+
+<pre id="resultado" style="margin-top:20px; background:#222; padding:10px;"></pre>
+
+<script>
+function gerar(){
+  let cliente = document.getElementById('cliente').value;
+  let servico = document.getElementById('servico').value;
+  let valor = document.getElementById('valor').value;
+
+  let texto = `Olá ${cliente},
+
+Segue orçamento da Estética Veicular Detalhamento Automotivo:
+
+Serviço: ${servico}
+Valor: R$ ${valor}
+
+Forma de pagamento: até 3x sem juros ou 12x com juros da máquina.
+
+Ficamos à disposição!`;
+
+  document.getElementById('resultado').innerText = texto;
+}
+</script>
+
+</body>
+</html>
